@@ -1,1 +1,23 @@
-const nilaiSiswa = [75, 88, 78, 90, 85];
+const pesertaLomba = [
+    "Alya",
+    "Bintang",
+    "Citra",
+    "Daffa",
+    "Nabila"
+];
+
+const namaDicari = "Citra";
+
+console.log("=== PENCARIAN PESERTA LOMBA ===");
+console.log("Nama:", namaDicari);
+
+if (pesertaLomba.includes(namaDicari)) {
+    const indeks = pesertaLomba.indexOf(namaDicari);
+
+    console.log("Status: Terdaftar");
+    console.log("Indeks:", indeks);
+    console.log("Nomor urut:", indeks + 1);
+} else {
+    console.log("Status: Belum terdaftar");
+    console.log("Data peserta tidak ditemukan.");
+}
