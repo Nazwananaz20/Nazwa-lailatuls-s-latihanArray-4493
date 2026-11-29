@@ -1,4 +1,4 @@
-const daftarSiswa = [ "Nazwa", "Hakim", "Zahwa", "Edo", "Agiv"];
+const daftarSiswa = [ "Nazwa", "Gwennifer", "Zahwa", "Habibi", "Arip"];
 
 const nilaiUjian = [80,90,85,75,77];
 
