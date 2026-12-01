@@ -6,23 +6,28 @@ const namaSiswa = [
     "Eko"
 ];
 
-const nilaiSiswa = [80, 75, 90, 85, 78];
+const nilaiSiswa = [80, 75, 90, 85, 70];
 
-console.log("=== PENGOLAHAN NILAI SISWA ===");
+console.log("Jumlah siswa:", namaSiswa.length);
 
-if (nilaiSiswa.length === 0) {
-    console.log("Data nilai siswa masih kosong.");
+console.log("Siswa pertama:", namaSiswa[0], "- Nilai:", nilaiSiswa[0]);
+
+const indeksTerakhir = namaSiswa.length - 1;
+console.log("Siswa terakhir:", namaSiswa[indeksTerakhir], "- Nilai:", nilaiSiswa[indeksTerakhir]);
+
+nilaiSiswa[1] = 88;
+
+nilaiSiswa[4] = 82;
+
+console.log("Siswa ketiga:", namaSiswa[2], "- Nilai:", nilaiSiswa[2]);
+
+console.log("Daftar Nama Siswa:", namaSiswa);
+console.log("Daftar Nilai Siswa:", nilaiSiswa);
+
+const indeksDicari = 5;
+
+if (indeksDicari >= 0 && indeksDicari < namaSiswa.length) {
+    console.log("Data ditemukan:", namaSiswa[indeksDicari], "- Nilai:", nilaiSiswa[indeksDicari]);
 } else {
-    let totalNilai = 0;
-
-    for (let i = 0; i < nilaiSiswa.length; i++) {
-        console.log(namaSiswa[i] + ": " + nilaiSiswa[i]);
-        totalNilai += nilaiSiswa[i];
-    }
-
-    const rataRata = totalNilai / nilaiSiswa.length;
-
-    console.log("Jumlah siswa:", nilaiSiswa.length);
-    console.log("Total nilai:", totalNilai);
-    console.log("Rata-rata nilai:", rataRata);
+    console.log("Indeks", indeksDicari, "tidak tersedia.");
 }
