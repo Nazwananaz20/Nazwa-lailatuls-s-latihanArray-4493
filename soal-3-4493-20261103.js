@@ -1,23 +1,6 @@
-const pesertaLomba = [
-    "Alya",
-    "Bintang",
-    "Citra",
-    "Daffa",
-    "Nabila"
-];
-
-const namaDicari = "Citra";
-
-console.log("=== PENCARIAN PESERTA LOMBA ===");
-console.log("Nama:", namaDicari);
-
-if (pesertaLomba.includes(namaDicari)) {
-    const indeks = pesertaLomba.indexOf(namaDicari);
-
-    console.log("Status: Terdaftar");
-    console.log("Indeks:", indeks);
-    console.log("Nomor urut:", indeks + 1);
-} else {
-    console.log("Status: Belum terdaftar");
-    console.log("Data peserta tidak ditemukan.");
-}
+const nilaiSiswa = [75, 80, 65, 90, 85]
+nilaiSiswa[1] = 88;
+nilaiSiswa[2] = 78;
+console.log("Array setelah perubahan:", nilaiSiswa);
+console.log("Nilai pertama:", nilaiSiswa[0]);
+console.log("Nilai terakhir:", nilaiSiswa[nilaiSiswa.length - 1]);
